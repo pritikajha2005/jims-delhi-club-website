@@ -2,6 +2,8 @@
 
 A responsive, single-page concept website for **Jim's Delhi Club**, an Indian street-food takeaway at 72 Albert Street, Stobswell, Dundee (DD4 6QH). It was built for the LogoutSpells Tech Intern assignment.
 
+**Live site:** [https://jims-delhi-club-website.vercel.app/](https://jims-delhi-club-website.vercel.app/)
+
 > **Note:** This is an unofficial student concept. It is not affiliated with or endorsed by Jim's Delhi Club. For current menus and opening hours, use the club's Instagram: [@jims_delhi_club](https://www.instagram.com/jims_delhi_club/).
 
 ## Tech stack
@@ -60,22 +62,6 @@ python -m http.server 5173
 ```
 
 Alternatively, run `npx serve .` (Node) or use the VS Code "Live Server" extension.
-
-## Deploy to Vercel
-
-**Option A: Vercel dashboard (no CLI)**
-1. Push this folder to a GitHub repository.
-2. Go to [vercel.com/new](https://vercel.com/new) and import the repository.
-3. Framework preset: **Other**. Leave the build command empty and set the output directory to `./`. If the repo root is the parent folder, set **Root Directory** to `jims-delhi-club`.
-4. Click **Deploy**. Vercel serves `index.html` as a static site.
-
-**Option B: Vercel CLI**
-```bash
-npm i -g vercel
-cd jims-delhi-club
-vercel        # preview deployment
-vercel --prod # production deployment
-```
 
 ## Accessibility and quality notes
 
