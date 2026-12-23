@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jim's Delhi Club · Indian street food in Stobswell, Dundee (concept site)</title>
+  <meta name="description" content="A concept website for Jim's Delhi Club, an Indian street-food takeaway at 72 Albert Street, Dundee. Naanwiches, pacos and chacos on a menu that changes every month.">
+  <meta name="theme-color" content="#5c1220">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Fraunces (expressive display serif) + DM Sans (clean, readable body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..900,50;1,9..144,400..900,50&display=swap" rel="stylesheet">
+
+  <!-- Preload the hero image so the first screen paints quickly -->
+  <link rel="preload" as="image" href="assets/images/hero-butter-chicken.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <!-- Mark that JS is running, so scroll-reveal styles only apply when they can be undone -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Honesty bar: this is not the restaurant's official site -->
+  <p class="concept-bar">
+    Student concept website — not the official site of Jim's Delhi Club.
+    <a href="#about-this-site">About this site</a>
+  </p>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="#home" aria-label="Jim's Delhi Club, back to top">
+        <span class="logo__mark" aria-hidden="true">J</span>
+        <span class="logo__text">Jim's <em>Delhi</em> Club</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="https://www.instagram.com/jims_delhi_club/" target="_blank" rel="noopener">
+          This month's menu <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Indian street food · Stobswell, Dundee</p>
+          <h1 class="hero__title" id="hero-title">
+            Your local <em>naanwich</em> dealer.
+          </h1>
+          <p class="hero__lede">
+            Naanwiches, pacos and chacos from 72 Albert Street. Run by Dundonian
+            Jim Ferrie, with a short menu that changes every month and is mostly
+            made to take away.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#menu">Explore the menu</a>
+            <a class="btn btn--ghost" href="#visit">Find us</a>
+          </div>
+        </div>
+
+        <figure class="hero__media">
+          <div class="arch arch--hero">
+            <img src="assets/images/hero-butter-chicken.webp" width="1600" height="1200"
+                 alt="A bowl of butter chicken topped with cream and coriander on a wooden table"
+                 fetchpriority="high">
+          </div>
+          <!-- Rotating badge: text set on a circular SVG path -->
+          <div class="badge" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="badge-circle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+              <text><textPath href="#badge-circle" textLength="286" lengthAdjust="spacing">new menu every month · new menu every month ·</textPath></text>
+            </svg>
+            <span class="badge__star">✦</span>
+          </div>
+          <figcaption class="caption">Illustrative photo: butter chicken, not taken at Jim's Delhi Club.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Scrolling ticker: duplicated text so the loop is seamless -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Naanwich</span><span>✦</span><span>Paco</span><span>✦</span><span>Chaco</span><span>✦</span><span>New menu monthly</span><span>✦</span><span>72 Albert Street</span><span>✦</span>
+        <span>Naanwich</span><span>✦</span><span>Paco</span><span>✦</span><span>Chaco</span><span>✦</span><span>New menu monthly</span><span>✦</span><span>72 Albert Street</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__copy reveal">
+          <p class="eyebrow">About the club</p>
+          <h2 class="section-title" id="about-title">Delhi street food with a <em>Dundee</em> accent.</h2>
+          <p>
+            Jim's Delhi Club is an Indian street-food shop on Albert Street in Stobswell,
+            a short walk from Dundee city centre. Before opening the shop, owner James
+            "Jim" Ferrie ran popular home meal kits for cooking Indian food at home.
+          </p>
+          <p>
+            The food is built around Indian breads with something good folded inside:
+            naan becomes a <strong>naanwich</strong>, paratha becomes a <strong>paco</strong>,
+            chapati becomes a <strong>chaco</strong>. There's a little Scotland in it too.
+            Lamb stovies have been a favourite.
+          </p>
+
+          <ul class="facts" role="list">
+            <li><span class="facts__num">01</span><span><strong>Takeaway first.</strong> Takeaway is the main trade, so plan to eat on the go.</span></li>
+            <li><span class="facts__num">02</span><span><strong>Small and changing.</strong> The menu changes every month, so there's always a reason to go back.</span></li>
+            <li><span class="facts__num">03</span><span><strong>Indian-Scottish.</strong> With, as one critic put it, "a splash of Mexican".</span></li>
+          </ul>
+        </div>
+
+        <figure class="about__media reveal">
+          <div class="arch arch--tall">
+            <img src="assets/images/delhi-paratha-stall.webp" width="1200" height="900" loading="lazy"
+                 alt="A cook frying paratha in ghee in a large wok at a street stall, with trays of fillings alongside">
+          </div>
+          <figcaption class="caption">The inspiration: paratha frying in ghee in Parathe Wali Gali, Delhi. Illustrative photo, not Jim's kitchen.</figcaption>
+        </figure>
+      </div>
+
+      <!-- Press pull quote (verified: Sunday Times review, via Harden's) -->
+      <div class="container">
+        <blockquote class="pullquote reveal">
+          <p>"Bold-flavoured, big-hearted food to fill the belly and put a smile on your face."</p>
+          <footer>Chitra Ramaswamy, <cite>The Sunday Times</cite>, October 2026</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow--light">The menu</p>
+          <h2 class="section-title" id="menu-title">Three breads. <em>Endless</em> fillings.</h2>
+          <p class="section-head__intro">
+            The fillings change every month, but these are the house formats. For this
+            month's dishes, look for the
+            “<span data-month-highlight>monthly menu</span>” highlight on Instagram.
+          </p>
+        </header>
+
+        <div class="menu-cards">
+          <article class="menu-card reveal">
+            <div class="menu-card__img">
+              <img src="assets/images/naan-takeaway-tray.webp" width="900" height="675" loading="lazy"
+                   alt="Garlic naan, chana masala and curry with rice in a paper takeaway tray">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__kicker">Naan</p>
+              <h3 class="menu-card__title">The Naanwich</h3>
+              <p>The one the club is known for: naan folded around a filling. Butter chicken has been a favourite.</p>
+            </div>
+          </article>
+
+          <article class="menu-card menu-card--offset reveal">
+            <div class="menu-card__img">
+              <img src="assets/images/stacked-parathas.webp" width="900" height="675" loading="lazy"
+                   alt="A tall stack of golden, flaky parathas seen from above">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__kicker">Paratha</p>
+              <h3 class="menu-card__title">The Paco</h3>
+              <p>A taco made with flaky paratha instead of a tortilla. This is where the splash of Mexican comes in.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <div class="menu-card__img">
+              <img src="assets/images/chapati-chana.webp" width="900" height="1200" loading="lazy"
+                   alt="A soft chapati with a spoonful of chickpea curry in a red basket">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__kicker">Chapati</p>
+              <h3 class="menu-card__title">The Chaco</h3>
+              <p>The same idea built on a soft chapati, making three breads in one family. The monthly menu lists this month's fillings.</p>
+            </div>
+          </article>
+        </div>
+        <p class="caption caption--light menu__img-note">All menu photos are illustrative and were not taken at Jim's Delhi Club.</p>
+
+        <!-- Past dishes: verified from press, clearly labelled as NOT current -->
+        <div class="past-menu reveal">
+          <div class="past-menu__head">
+            <h3>Spotted on past menus</h3>
+            <p>Dishes named in press coverage from 2022 to 2026. Past menus, not this month's.</p>
+          </div>
+          <ul class="past-menu__list" role="list">
+            <li>Butter chicken naanwich</li>
+            <li>Lamb stovies</li>
+            <li>Chana masala</li>
+            <li>Butter chicken bagel <small>(one-off collab with Heather Street Food)</small></li>
+          </ul>
+        </div>
+
+        <div class="menu-cta reveal">
+          <p>Each month's menu is posted to the club's Instagram highlights.</p>
+          <a class="btn btn--turmeric" href="https://www.instagram.com/jims_delhi_club/" target="_blank" rel="noopener">
+            <span>See <span data-month>this month's</span> menu</span> <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT US ============ -->
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="container visit__grid">
+        <div class="visit__info reveal">
+          <p class="eyebrow">Visit us</p>
+          <h2 class="section-title" id="visit-title">72 Albert Street, <em>Stobswell</em>.</h2>
+
+          <address class="address-card">
+            <span class="address-card__label">Address</span>
+            Jim's Delhi Club<br>
+            72 Albert Street<br>
+            Dundee DD4 6QH<br>
+            Scotland
+          </address>
+
+          <div class="hours-card">
+            <span class="address-card__label">Opening hours</span>
+            <p>
+              <strong>Check Instagram before you go.</strong> Published listings
+              disagree about the hours, and they've changed over time, so we aren't
+              printing hours that might be wrong. The club's Instagram bio has the
+              current hours.
+            </p>
+          </div>
+
+          <div class="visit__actions">
+            <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=72+Albert+Street,+Dundee+DD4+6QH" target="_blank" rel="noopener">
+              Get directions <span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn--ghost" href="https://www.instagram.com/jims_delhi_club/" target="_blank" rel="noopener">
+              Check today's hours <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="visit__side reveal">
+          <div class="map-frame">
+            <iframe
+              title="Map showing 72 Albert Street, Dundee"
+              src="https://www.google.com/maps?q=72+Albert+Street,+Dundee+DD4+6QH&amp;output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+          <!-- First-timer's guide -->
+          <ol class="guide" role="list">
+            <li><span class="guide__num">1</span><div><strong>Check the hours</strong><p>Look at the Instagram bio on the day you plan to go.</p></div></li>
+            <li><span class="guide__num">2</span><div><strong>See what's cooking</strong><p>The monthly menu is in the Instagram highlights.</p></div></li>
+            <li><span class="guide__num">3</span><div><strong>Plan to take away</strong><p>Takeaway is the main trade, so expect to eat on the go.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__inner reveal">
+        <p class="eyebrow eyebrow--light">Contact</p>
+        <h2 class="contact__title" id="contact-title">Say hello <em>on Instagram</em>.</h2>
+        <p class="contact__text">
+          The club posts its monthly menus and opening hours on Instagram. We found no phone
+          number or email in published sources, so Instagram is the best way to get
+          in touch.
+        </p>
+        <div class="contact__actions">
+          <a class="btn btn--turmeric btn--lg" href="https://www.instagram.com/jims_delhi_club/" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="icon__dot"/></svg>
+            @jims_delhi_club
+          </a>
+          <a class="btn btn--outline-light btn--lg" href="https://www.google.com/maps/search/?api=1&amp;query=72+Albert+Street,+Dundee+DD4+6QH" target="_blank" rel="noopener">
+            Open in Google Maps <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo--light" href="#home">
+          <span class="logo__mark" aria-hidden="true">J</span>
+          <span class="logo__text">Jim's <em>Delhi</em> Club</span>
+        </a>
+        <p>Indian street food<br>72 Albert Street, Dundee DD4 6QH</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <h2 class="footer__heading">Explore</h2>
+        <ul role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__follow">
+        <h2 class="footer__heading">Follow</h2>
+        <ul role="list">
+          <li><a href="https://www.instagram.com/jims_delhi_club/" target="_blank" rel="noopener">Instagram ↗</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=72+Albert+Street,+Dundee+DD4+6QH" target="_blank" rel="noopener">Directions ↗</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__about" id="about-this-site">
+        <h2 class="footer__heading">About this site</h2>
+        <p>
+          An unofficial concept website made for a student assignment. It isn't
+          affiliated with or endorsed by Jim's Delhi Club. The information comes from
+          public sources (<a href="https://www.theskinny.co.uk/food-and-drink/news/dundee-venues-round-up-march-2022" target="_blank" rel="noopener">The Skinny</a>,
+          <a href="https://www.hardens.com/az/restaurants/dundee/dd4/jim-s-delhi-club.htm" target="_blank" rel="noopener">Harden's / The Sunday Times</a>
+          and the club's Instagram), checked in December 2026.
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer__credits">
+      <details>
+        <summary>Photo credits</summary>
+        <p>All photos are illustrative, from Wikimedia Commons. None were taken at Jim's Delhi Club.</p>
+        <ul role="list">
+          <li><a href="https://commons.wikimedia.org/wiki/File:Butter_Chicken,_City_Grill_Kottayam.jpg" target="_blank" rel="noopener">Butter chicken</a> by Vis M, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Cooking_paratha_in_ghee_at_a_shop_in_parathe_wali_gali,_Delhi,_India.jpg" target="_blank" rel="noopener">Cooking paratha in ghee, Delhi</a> by Ravi Dwivedi, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Butter_chicken_curry,_chana_masala,_garlic_naan,_samosa_(24532684364).jpg" target="_blank" rel="noopener">Garlic naan, chana masala and curry</a> by T.Tseng, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Stacked_Indian_breads_-_Parathas.jpg" target="_blank" rel="noopener">Stacked parathas</a> by Sneha G Gupta, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Chapati_with_Chana_Curry.jpg" target="_blank" rel="noopener">Chapati with chana curry</a> by Gaurav Dhwaj Khadka, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        </ul>
+        <p>Images were resized and converted to WebP. No other changes were made.</p>
+      </details>
+      <p class="footer__copy">© <span id="year">2026</span> Jim's Delhi Club concept site. Student project.</p>
+    </div>
+  </footer>
+</body>
+</html>
